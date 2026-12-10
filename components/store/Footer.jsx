@@ -34,6 +34,21 @@ export default function Footer({ site }) {
                         </span>
                         WhatsApp: <span className="tabular-nums">{site.whatsapp}</span>
                     </a>
+                    {/* The API only accepts https:// here; checked again so a
+                        bad value never becomes a javascript: or relative link. */}
+                    {site.facebook?.startsWith("https://") ? (
+                        <a
+                            href={site.facebook}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-3 hover:text-kagoj"
+                        >
+                            <span aria-hidden className="w-4 text-center text-xs font-bold text-sona">
+                                FB
+                            </span>
+                            Facebook পেজ
+                        </a>
+                    ) : null}
                     <a href={`mailto:${site.email}`} className="flex items-center gap-3 hover:text-kagoj">
                         <Mail aria-hidden className="h-4 w-4 text-sona" />
                         {site.email}

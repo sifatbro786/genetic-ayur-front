@@ -64,21 +64,16 @@ export default function Footer({ site }) {
                     <p className="max-w-3xl">{site.footer.disclaimer}</p>
                     <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
                         <span>{site.footer.copyright}</span>
-                        <span className="flex items-center gap-5">
-                            <span>
-                                Designed and developed by{" "}
-                                <a
-                                    href="https://strsltd.com"
-                                    target="_blank"
-                                    rel="noopener"
-                                    className="font-medium text-sona-light underline-offset-4 hover:underline"
-                                >
-                                    STR Solutions LTD
-                                </a>
-                            </span>
-                            <Link href="/admin" className="hover:text-kagoj">
-                                Admin
-                            </Link>
+                        <span>
+                            Designed and developed by{" "}
+                            <a
+                                href="https://strsltd.com"
+                                target="_blank"
+                                rel="noopener"
+                                className="font-medium text-sona-light underline-offset-4 hover:underline"
+                            >
+                                STR Solutions LTD
+                            </a>
                         </span>
                     </div>
                 </div>
